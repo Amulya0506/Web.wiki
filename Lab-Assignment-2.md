@@ -14,3 +14,5 @@ url:
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(19).png)
 urltoimage:
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(21).png)
+
+(ii)Election search
