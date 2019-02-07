@@ -29,6 +29,7 @@ https://github.com/Amulya0506/Web/blob/master/lab_assignment2/video.html
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(31).png)
 
 Step6: When we click on us news
+https://github.com/Amulya0506/Web/blob/master/lab_assignment2/us.html
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(32).png)
 
 Step7: Sign in
