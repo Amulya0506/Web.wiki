@@ -7,5 +7,6 @@ Step2: Created few menu items, search box and a search button
 https://github.com/Amulya0506/Web/blob/master/lab_assignment3/Home_youtube.html
 
 Step3: Retrieved videos using API by assigning height and width
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(46).png)
 
                                             Task-2
