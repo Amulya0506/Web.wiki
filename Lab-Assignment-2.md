@@ -59,3 +59,4 @@ Step4: If same letter forms a line either horizontally or vertically or diagonal
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(40).png)
 
 Step5: If none are able to form a line it displays it as tie. 
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(42).png)
