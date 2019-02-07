@@ -25,6 +25,7 @@ Step1:
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(4).png)   
 
 step2:
+https://github.com/Amulya0506/Web/blob/master/lab_assignment1/professor.html
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(5).png)
 
 Step3:
