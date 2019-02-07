@@ -3,6 +3,7 @@
 Step1: Generated an API by clicking on the given hyperlink
 
 Step2: Created a basic web page with menu items and search field 
+https://github.com/Amulya0506/Web/blob/master/lab_assignment2/App.html
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(8).png)
 
 Step3: Obtained JSON information with the help of available API 
