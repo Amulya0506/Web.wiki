@@ -1,7 +1,6 @@
                                  Lab Assignment-1
 
 Step:1 
-https://github.com/Amulya0506/Web/blob/master/lab_assignment2/App.html
 Created a web page that provides option for choosing career option, different levels of education and semester with drop down lists. 
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(1).png)
 
