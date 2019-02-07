@@ -56,5 +56,6 @@ Step3: When the user makes a valid move i.e. If the user clicks on an empty squa
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(39).png)
 
 Step4: If same letter forms a line either horizontally or vertically or diagonally that letter wins the game. 
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(40).png)
 
 Step5: If none are able to form a line it displays it as tie. 
