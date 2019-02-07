@@ -46,7 +46,9 @@ https://github.com/Amulya0506/Web/blob/master/lab_assignment2/register.html
                                       Tic-tac-toe game (Using Angular JS)
 Step1: Designed a game board with the help of http service which loads information from a JSON file.
 https://github.com/Amulya0506/Web/blob/master/lab_assignment2/Tic-Tac-Toe-AngularJS-master/public/index.html
+
 Step2: We can start the game only when the user clicks the new game button. 
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(37).png)
 Wrote a piece of code to display turn, winner and tie.
 
 Step3: When the user makes a valid move i.e. If the user clicks on an empty square it loads images on corresponding places. 
