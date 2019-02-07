@@ -1,4 +1,4 @@
-                                    Lab Assignment-1
+                                 Lab Assignment-1
 
 Step:1 
 Created a web page that provides option for choosing career option, different levels of education and semester with drop down lists. 
@@ -18,3 +18,4 @@ When a person get registered by clicking register button automatically the avail
 
 The above steps are same even for other streams. 
 Step1:
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(4).png)   
