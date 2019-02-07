@@ -50,6 +50,7 @@ https://github.com/Amulya0506/Web/blob/master/lab_assignment2/Tic-Tac-Toe-Angula
 Step2: We can start the game only when the user clicks the new game button. 
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(37).png)
 Wrote a piece of code to display turn, winner and tie.
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(38).png)
 
 Step3: When the user makes a valid move i.e. If the user clicks on an empty square it loads images on corresponding places. 
 Step4: If same letter forms a line either horizontally or vertically or diagonally that letter wins the game. 
