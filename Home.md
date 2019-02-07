@@ -10,6 +10,7 @@ When we select submit button with the desired combination(computer science, mast
 
 Step3:
 If we select any of the course description hyperlink or textbook image it will provide details of available seats and a page for registration. 
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(3).png)
 
 Step4:
 When a person get registered by clicking register button automatically the available seats will reduce.
