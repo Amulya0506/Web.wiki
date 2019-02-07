@@ -53,5 +53,8 @@ Wrote a piece of code to display turn, winner and tie.
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(38).png)
 
 Step3: When the user makes a valid move i.e. If the user clicks on an empty square it loads images on corresponding places. 
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(39).png)
+
 Step4: If same letter forms a line either horizontally or vertically or diagonally that letter wins the game. 
+
 Step5: If none are able to form a line it displays it as tie. 
