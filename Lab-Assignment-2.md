@@ -34,3 +34,4 @@ Step7: Sign in
 
 Step8: Register
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(34).png)
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(35).png)
