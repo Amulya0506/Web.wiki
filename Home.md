@@ -11,6 +11,7 @@ When we select submit button with the desired combination(computer science, mast
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(2).png)
 
 Step3:
+https://github.com/Amulya0506/Web/blob/master/lab_assignment1/Course1.html
 If we select any of the course description hyperlink or textbook image it will provide details of available seats and a page for registration. 
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(3).png)
 
