@@ -14,3 +14,4 @@ If we select any of the course description hyperlink or textbook image it will p
 
 Step4:
 When a person get registered by clicking register button automatically the available seats will reduce.
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(7).png)
