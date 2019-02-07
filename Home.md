@@ -1,2 +1,13 @@
                                     Lab Assignment-1
 
+Step:1
+Created a web page that provides option for choosing career option, different levels of education and semester with drop down lists. 
+
+Step:2
+When we select submit button with the desired combination(computer science, masters, spring) it would redirect to the page that contain information about the courses that are offered in this semester, prerequisites for each course, credit hours, duration and the corresponding faculty dealing that course. 
+
+Step3:
+If we select any of the course description hyperlink or textbook image it will provide details of available seats and a page for registration. 
+
+Step4:
+When a person get registered by clicking register button automatically the available seats will reduce.
