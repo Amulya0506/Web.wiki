@@ -2,7 +2,9 @@
                                             Task-1
 Step1: Generated YouTube Data V3 API key from https://console.developers.google.com
 https://github.com/Amulya0506/Web/blob/master/lab_assignment3/script1.js
+
 Step2: Created few menu items, search box and a search button
+https://github.com/Amulya0506/Web/blob/master/lab_assignment3/Home_youtube.html
 
 Step3: Retrieved videos using API by assigning height and width
 
