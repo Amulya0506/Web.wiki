@@ -6,6 +6,7 @@ Created a web page that provides option for choosing career option, different le
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(1).png)
 
 Step:2
+https://github.com/Amulya0506/Web/blob/master/lab_assignment1/Instructor.html
 When we select submit button with the desired combination(computer science, masters, spring) it would redirect to the page that contain information about the courses that are offered in this semester, prerequisites for each course, credit hours, duration and the corresponding faculty dealing that course. 
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(2).png)
 
