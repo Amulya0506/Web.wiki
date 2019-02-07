@@ -1,6 +1,7 @@
                                      Lab Assignment-2
                                      part-1(News app using API)
 Step1: Generated an API by clicking on the given hyperlink
+
 Step2: Created a basic web page with menu items and search field 
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(8).png)
 
