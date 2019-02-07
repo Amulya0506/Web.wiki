@@ -1,8 +1,8 @@
                                     Lab Assignment-1
 
-Step:1 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(1).png)
+Step:1 
 Created a web page that provides option for choosing career option, different levels of education and semester with drop down lists. 
-
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(1).png)
 
 Step:2
 When we select submit button with the desired combination(computer science, masters, spring) it would redirect to the page that contain information about the courses that are offered in this semester, prerequisites for each course, credit hours, duration and the corresponding faculty dealing that course. 
