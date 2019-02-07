@@ -11,3 +11,14 @@ Step3: Retrieved videos using API by assigning height and width
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(47).png)
 
                                             Task-2
+Step1:
+Created a twitter application by clicking on create new app
+
+Step2:
+Generated consumer key, consumer_secret, access token, access token secret
+
+Step3:
+Wrote a code to retrieve twitters friends list
+
+Step4:
+Linked that code to the tree data format
