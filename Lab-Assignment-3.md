@@ -18,7 +18,7 @@ Created a twitter application by clicking on create new app
 
 Step2:
 Generated consumer key, consumer_secret, access token, access token secret
-
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20from%202018-02-26%2019-40-53.png)
 
 Step3:
 Wrote a code to retrieve twitters friends list
