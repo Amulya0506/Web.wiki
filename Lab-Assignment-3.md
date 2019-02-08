@@ -26,3 +26,4 @@ https://github.com/Amulya0506/Web/blob/master/lab_assignment3/friend.js
 
 Step4:
 Linked that code to the tree data format
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/output.JPG)
