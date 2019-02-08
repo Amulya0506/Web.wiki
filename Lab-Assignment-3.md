@@ -14,9 +14,11 @@ Step3: Retrieved videos using API by assigning height and width
 Step1:
 Created a twitter application by clicking on create new app
 ![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(49).png)
+![](https://github.com/Amulya0506/Web/blob/master/Assignment%20screenshots/Screenshot%20(50).png)
 
 Step2:
 Generated consumer key, consumer_secret, access token, access token secret
+
 
 Step3:
 Wrote a code to retrieve twitters friends list
